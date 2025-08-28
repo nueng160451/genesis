@@ -1,0 +1,15 @@
+{
+  "name": "esp8266-line-server",
+  "version": "1.0.0",
+  "description": "Node.js server เชื่อมต่อ ESP8266 กับ LINE Messaging API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  }
+}
